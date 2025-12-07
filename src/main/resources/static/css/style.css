@@ -1,0 +1,99 @@
+/* 전체 배경 */
+body {
+  background: linear-gradient(135deg, #eef3ff, #f7ecff);
+  font-family: 'Pretendard', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* 홈 컨테이너 */
+.home-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+/* 메인 타이틀 */
+.title {
+  font-size: 58px;
+  font-weight: 900;
+  background: linear-gradient(90deg, #6a5bff, #9f66ff, #5fc8ff);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 20px rgba(123, 97, 255, 0.4);
+  margin-bottom: 20px;
+}
+
+/* 서브 텍스트 */
+.subtitle {
+  font-size: 20px;
+  color: #555;
+  margin-bottom: 60px;
+}
+
+/* 카드 리스트 */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 10px;
+}
+
+/* 카드 */
+.card {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 22px;
+  padding: 35px 25px;
+  font-size: 20px;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+/* 카드 hover 효과 */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  background: linear-gradient(135deg, rgba(120, 95, 255, 0.18), rgba(95, 200, 255, 0.22));
+  border-color: rgba(255,255,255,0.5);
+}
+
+/* 버튼 */
+.auth-buttons .btn {
+  padding: 10px 25px;
+  font-size: 18px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* 상세 페이지 */
+.detail-container {
+  width: 90%;
+  max-width: 800px;
+  margin: 100px auto;
+  padding: 40px;
+  background: rgba(255,255,255,0.55);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.detail-title {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #6a5bff, #5fc8ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.detail-desc {
+  font-size: 18px;
+  color: #555;
+}

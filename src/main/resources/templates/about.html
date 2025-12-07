@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>[당신의 이름] - About Me</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            min-height: 100vh;
+            padding: 50px 0;
+            font-family: 'Pretendard', sans-serif;
+        }
+        .about-container {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        .section-title {
+            color: #3b5998;
+            font-weight: 700;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #f0f0f0;
+            padding-bottom: 5px;
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #e0e0e0;
+            margin-bottom: 20px;
+        }
+        .skill-badge {
+            font-size: 14px;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        .blockquote p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+<div class="about-container">
+    <a href="/" class="btn btn-outline-secondary mb-4">🏠 Home</a>
+
+    <div class="text-center">
+        <h1 class="fw-bold mb-1">[당신의 이름]</h1>
+        <p class="text-muted fs-5">미래를 준비하는 백엔드 엔지니어 | Spring Boot & Java 17 학습자</p>
+    </div>
+
+    <hr class="my-4">
+
+    <h2 class="section-title">🚀 성장의 시작과 비전</h2>
+    <blockquote class="blockquote border-start border-primary border-5 ps-3 mb-4">
+        <p class="mb-0 fs-5">"저는 현재 백엔드 개발자를 꿈꾸는 예비 개발자입니다. 사실 이 프로젝트를 시작하기 전까지는 '내가 정말 이 길을 갈 수 있을까?' 하는 의구심이 있었습니다. 하지만 **Java 17과 Spring Boot**를 다루며 직접 API를 설계하고 보안 시스템을 구축하는 과정은 상상 이상으로 재미있었고, 제 적성을 확신하는 결정적인 계기가 되었습니다."</p>
+        <p class="mb-0 fs-5 mt-2">이 포트폴리오는 **백엔드 개발자를 향한 제 첫걸음**이자, AI의 도움을 받더라도 **스스로 완성해냈다는 사실**에 가장 큰 의미가 있습니다. 기말고사를 준비하는 과정에서도 느껴지는 이 뿌듯함은 앞으로 제가 꿈을 쫓아가는 데 큰 동기가 될 것입니다.</p>
+    </blockquote>
+
+    <h2 class="section-title">🛠️ 주요 기술 스택</h2>
+    <div class="row mb-4">
+        <div class="col-md-4">
+            <h5 class="fw-bold text-primary">Core & Framework</h5>
+            <span class="badge bg-primary skill-badge">Java 17 (주력)</span>
+            <span class="badge bg-primary skill-badge">Spring Boot 3.x</span>
+            <span class="badge bg-primary skill-badge">Spring Security</span>
+        </div>
+        <div class="col-md-4">
+            <h5 class="fw-bold text-success">Database & ORM</h5>
+            <span class="badge bg-success skill-badge">JPA / Hibernate</span>
+            <span class="badge bg-success skill-badge">MySQL (학습 중)</span>
+            <span class="badge bg-success skill-badge">H2 Database (현재 사용)</span>
+        </div>
+        <div class="col-md-4">
+            <h5 class="fw-bold text-warning">DevOps & Tool</h5>
+            <span class="badge bg-warning text-dark skill-badge">Git / GitHub</span>
+            <span class="badge bg-warning text-dark skill-badge">Gradle</span>
+            <span class="badge bg-warning text-dark skill-badge">Docker (Next Goal)</span>
+        </div>
+    </div>
+
+    <h2 class="section-title">🧠 배움과 도전의 자세</h2>
+    <ul class="list-group list-group-flush mb-4">
+        <li class="list-group-item">
+            <span class="fw-bold text-danger">성장 의지:</span> 이론 학습을 넘어, **직접 구현과 오류 해결**을 통해 기술을 체득하는 것을 가장 중요하게 생각합니다.
+        </li>
+        <li class="list-group-item">
+            <span class="fw-bold text-danger">도전 정신:</span> 이번 프로젝트의 난관을 겪으며, 문제의 **근본 원인을 파악**하고 해결하는 디버깅 과정의 중요성을 깨달았습니다.
+        </li>
+        <li class="list-group-item">
+            <span class="fw-bold text-danger">다음 목표:</span> **Docker 기반 배포** 및 **테스트 코드 작성**을 다음 목표로 설정하고, 실무에 즉시 투입 가능한 견고한 기술 스택을 완성해나갈 계획입니다.
+        </li>
+    </ul>
+
+    <h2 class="section-title">✉️ 연락 및 소통</h2>
+    <p>
+        **Email:** seunghyeon57@gmail.com <br>
+        **GitHub:** <a href="https://github.com/seunghyeonjeon57-dot" target="_blank">github.com/seunghyeonjeon57-dot</a>
+    </p>
+</div>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>로그인 - 포트폴리오</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <style>
+        /* 로그인 전용 보조 스타일 */
+        .auth-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .auth-card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            padding: 40px;
+            width: 360px;
+            text-align: center;
+        }
+        .auth-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .auth-desc {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 500;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            outline: none;
+            transition: border 0.2s;
+        }
+        .form-group input:focus {
+            border-color: #2575fc;
+        }
+        .btn-primary {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #2575fc;
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn-primary:hover {
+            background: #1a5ed0;
+        }
+        .auth-footer {
+            margin-top: 25px;
+            font-size: 0.85rem;
+            color: #555;
+        }
+        .auth-footer a {
+            color: #2575fc;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .auth-footer a:hover {
+            text-decoration: underline;
+        }
+        .toggle-password {
+            position: absolute;
+            right: 12px;
+            top: 38px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            color: #888;
+        }
+        .error-message {
+            color: #d32f2f;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+        }
+        .password-wrapper {
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+<div class="auth-wrapper">
+    <div class="auth-card">
+        <h2 class="auth-title">Welcome Back</h2>
+        <p class="auth-desc">계정으로 로그인하여 포트폴리오를 확인하세요</p>
+
+        <!-- 오류 메시지 표시 -->
+        <div th:if="${param.error}" class="error-message">
+            아이디 또는 비밀번호가 올바르지 않습니다.
+        </div>
+
+        <form th:action="@{/login}" method="post" class="auth-form">
+            <!-- 아이디 -->
+            <div class="form-group">
+                <label for="username">아이디</label>
+                <input type="text" id="username" name="username" placeholder="아이디 입력" required>
+            </div>
+
+            <!-- 비밀번호 -->
+            <div class="form-group password-wrapper">
+                <label for="password">비밀번호</label>
+                <input type="password" id="password" name="password" placeholder="비밀번호 입력" required>
+                <span class="toggle-password" onclick="togglePassword()">👁️</span>
+            </div>
+
+            <button type="submit" class="btn-primary">로그인</button>
+        </form>
+
+        <div class="auth-footer">
+            <p>계정이 없으신가요? <a th:href="@{/register}">회원가입</a></p>
+            <p><a th:href="@{/}">홈으로 돌아가기</a></p>
+        </div>
+    </div>
+</div>
+
+<script>
+    function togglePassword() {
+        const passwordInput = document.getElementById('password');
+        const type = passwordInput.type === 'password' ? 'text' : 'password';
+        passwordInput.type = type;
+    }
+</script>
+</body>
+</html>
+

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>기술스택 목록</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header>
+    <h1>기술스택</h1>
+</header>
+
+<main>
+    <a href="/techstack/create">새 기술 추가</a>
+    <ul>
+        <li th:each="tech : ${techList}">
+            <strong th:text="${tech.name}"></strong> : <span th:text="${tech.level}"></span>
+        </li>
+    </ul>
+</main>
+
+<footer>
+    <a href="/">홈으로</a>
+</footer>
+</body>
+</html>
+

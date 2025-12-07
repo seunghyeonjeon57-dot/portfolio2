@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>기술 스택</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+    <style>
+        body {
+          background: linear-gradient(135deg, #eef3ff, #f7ecff);
+          font-family: 'Pretendard', sans-serif;
+        }
+
+        .container-box {
+          max-width: 1000px;
+          margin: 80px auto;
+          background: rgba(255,255,255,0.55);
+          border-radius: 20px;
+          backdrop-filter: blur(14px);
+          border: 1px solid rgba(255,255,255,0.5);
+          padding: 50px;
+          box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+          animation: fadeUp 0.6s ease;
+        }
+
+        @keyframes fadeUp {
+          from {
+            opacity: 0;
+            transform: translateY(25px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0px);
+          }
+        }
+
+        h1 {
+          font-size: 50px;
+          font-weight: 900;
+          background: linear-gradient(90deg, #6a5bff, #9f66ff, #5fc8ff);
+          -webkit-background-clip: text;
+          color: transparent;
+          text-align: center;
+          margin-bottom: 20px;
+        }
+
+        .section-title {
+          font-size: 26px;
+          font-weight: 800;
+          margin-top: 40px;
+          margin-bottom: 18px;
+          color: #444;
+        }
+
+        .tech-list {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 14px;
+          margin-bottom: 10px;
+        }
+
+        .tech-item {
+          padding: 14px 18px;
+          background: linear-gradient(135deg, rgba(150,130,255,0.18), rgba(80,170,255,0.22));
+          border-radius: 16px;
+          font-size: 18px;
+          font-weight: 650;
+          color: #333;
+          border: 1px solid rgba(255,255,255,0.7);
+          box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+          transition: 0.25s ease;
+        }
+
+        .tech-item:hover {
+          transform: translateY(-5px);
+          background: linear-gradient(135deg, rgba(100,80,255,0.35), rgba(80,200,255,0.35));
+          box-shadow: 0px 8px 18px rgba(0,0,0,0.25);
+        }
+
+        .back-btn {
+          margin-top: 45px;
+          display: flex;
+          justify-content: center;
+        }
+
+        .back-btn a {
+          font-size: 18px;
+          font-weight: 700;
+          padding: 12px 30px;
+          border-radius: 12px;
+          text-decoration: none;
+          color: white;
+          background: linear-gradient(90deg, #6a5bff, #9f66ff);
+          transition: 0.3s ease;
+        }
+
+        .back-btn a:hover {
+          background: linear-gradient(90deg, #5fc8ff, #9f66ff);
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="container-box">
+    <h1>기술 스택</h1>
+
+    <div>
+        <div class="section-title">🔥 Backend 기반 기술</div>
+        <div class="tech-list">
+            <div class="tech-item">Java</div>
+            <div class="tech-item">Spring Boot</div>
+            <div class="tech-item">Spring Security</div>
+            <div class="tech-item">Spring MVC</div>
+            <div class="tech-item">JPA / Hibernate</div>
+        </div>
+    </div>
+
+    <div>
+        <div class="section-title">⚙ 데이터 & 서버</div>
+        <div class="tech-list">
+            <div class="tech-item">H2 DB</div>
+            <div class="tech-item">MySQL</div>
+            <div class="tech-item">JDBC</div>
+        </div>
+    </div>
+
+    <div>
+        <div class="section-title">🎨 Frontend & UI</div>
+        <div class="tech-list">
+            <div class="tech-item">HTML/CSS/JS</div>
+            <div class="tech-item">Bootstrap</div>
+            <div class="tech-item">Thymeleaf</div>
+        </div>
+    </div>
+
+    <div>
+        <div class="section-title">🛠️ Dev Tools</div>
+        <div class="tech-list">
+            <div class="tech-item">IntelliJ</div>
+            <div class="tech-item">Git & GitHub</div>
+            <div class="tech-item">Gradle</div>
+            <div class="tech-item">Postman</div>
+        </div>
+    </div>
+
+    <div class="back-btn">
+        <a href="/">홈으로가기</a>
+    </div>
+
+</div>
+
+</body>
+</html>

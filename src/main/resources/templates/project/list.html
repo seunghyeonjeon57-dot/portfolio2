@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>프로젝트 목록</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header>
+  <h1>프로젝트</h1>
+</header>
+
+<main>
+  <a href="/project/create">새 프로젝트 생성</a>
+  <ul>
+    <li th:each="proj : ${projectList}">
+      <strong th:text="${proj.title}"></strong> : <span th:text="${proj.description}"></span>
+    </li>
+  </ul>
+</main>
+
+<footer>
+  <a href="/">홈으로</a>
+</footer>
+</body>
+</html>

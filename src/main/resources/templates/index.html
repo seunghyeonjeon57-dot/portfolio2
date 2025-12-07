@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>홈 - 포트폴리오</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            height: 100%;
+        }
+        .home-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            color: #fff;
+            text-align: center;
+        }
+        .home-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        .home-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        .home-buttons a {
+            text-decoration: none;
+            color: #fff;
+            background: #2575fc;
+            padding: 12px 28px;
+            border-radius: 10px;
+            font-weight: 600;
+            margin: 0 10px;
+            transition: background 0.2s;
+        }
+        .home-buttons a:hover {
+            background: #1a5ed0;
+        }
+    </style>
+</head>
+<body>
+<div class="home-wrapper">
+    <h1 class="home-title">Welcome to My Portfolio</h1>
+    <p class="home-subtitle">최신 UI/UX로 만들어진 나의 포트폴리오 사이트입니다.</p>
+    <div class="home-buttons">
+        <a th:href="@{/login}">로그인</a>
+        <a th:href="@{/register}">회원가입</a>
+    </div>
+</div>
+</body>
+</html>
